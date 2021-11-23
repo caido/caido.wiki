@@ -1,2 +1,2 @@
-[🏠 Home](https://github.com/caido/caido/wiki)<br/>
-[❓ FAQ](https://github.com/caido/caido/wiki/FAQ)
+### [🏠 Home](https://github.com/caido/caido/wiki)
+### [❓ FAQ](https://github.com/caido/caido/wiki/FAQ)
