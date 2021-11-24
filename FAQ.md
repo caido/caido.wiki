@@ -12,4 +12,4 @@ Yes, but it is a bit complicated ([we are working on it](https://github.com/caid
 |----|----------|
 | Linux | `~/.local/share/caido` |
 | MacOS | `/Users/<USER>/Library/Application\ Support/io.caido.Caido/` |
-| Windows | TBD |
+| Windows | C:\\users\<USER>\AppData\Roaming\caido\Caido\data |
